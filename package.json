@@ -1,18 +1,17 @@
 {
   "name": "facemark-android",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "android:add": "cap add android",
     "android:sync": "cap sync android",
-    "android:open": "cap open android"
+    "models": "node scripts/download-models.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
-    "@capacitor/core": "^7.4.3"
+    "@capacitor/core": "^7.4.3",
+    "@vladmandic/face-api": "^1.7.15"
   },
   "devDependencies": {
     "@capacitor/cli": "^7.4.3",
